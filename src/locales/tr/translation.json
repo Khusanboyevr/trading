@@ -1,0 +1,45 @@
+{
+    "hero": {
+        "title_start": "Ticaret Marketinde",
+        "title_end": "Ustalık Kazanın",
+        "subtitle": "Karlı tüccarların seçkin topluluğuna katılın. Kanıtlanmış stratejileri, kusursuz risk yönetimini ve psikolojiyi öğrenin.",
+        "cta_primary": "Mentorluğa Katıl",
+        "cta_secondary": "Sonuçları Gör"
+    },
+    "nav": {
+        "home": "Ana Sayfa",
+        "results": "Sonuçlar",
+        "strategy": "Strateji",
+        "students": "Öğrenciler",
+        "about": "Hakkında",
+        "start": "Başla"
+    },
+    "results": {
+        "title": "Kanıtlanmış Sonuçlar",
+        "month_growth": "Aylık Büyüme",
+        "win_rate": "Kazanma Oranı"
+    },
+    "students": {
+        "title": "Öğrenci Başarıları"
+    },
+    "strategy": {
+        "title": "Stratejilerimiz"
+    },
+    "about": {
+        "title": "Tüccar Hakkında"
+    },
+    "contact": {
+        "title": "İletişime Geç",
+        "name": "Adınız",
+        "phone": "Telefon Numarası",
+        "message": "Mesaj",
+        "send": "Mesaj Gönder",
+        "community": "Topluluğumuza Katılın"
+    },
+    "footer": {
+        "desc": "Tüccarların tutarlılık ve finansal özgürlüğe ulaşmasına yardımcı oluyoruz.",
+        "quick_links": "Hızlı Linkler",
+        "connect": "Bağlan",
+        "rights": "Tüm hakları saklıdır."
+    }
+}

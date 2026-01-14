@@ -1,0 +1,45 @@
+{
+    "hero": {
+        "title_start": "Savdo San'atini",
+        "title_end": "Mukammal Egallang",
+        "subtitle": "Daromadli treyderlar hamjamiyatiga qo'shiling. Sinovdan o'tgan strategiyalar, risk menejment va psixologiyani o'rganing.",
+        "cta_primary": "Mentorlikka Qo'shilish",
+        "cta_secondary": "Natijalarni Ko'rish"
+    },
+    "nav": {
+        "home": "Bosh Sahifa",
+        "results": "Natijalar",
+        "strategy": "Strategiya",
+        "students": "O'quvchilar",
+        "about": "Haqida",
+        "start": "Boshlash"
+    },
+    "results": {
+        "title": "Isbotlangan Natijalar",
+        "month_growth": "Oylik O'sish",
+        "win_rate": "G'alaba Foizi"
+    },
+    "students": {
+        "title": "O'quvchilar Natijalari"
+    },
+    "strategy": {
+        "title": "Bizning Strategiyalar"
+    },
+    "about": {
+        "title": "Treyder Haqida"
+    },
+    "contact": {
+        "title": "Bog'lanish",
+        "name": "Ismingiz",
+        "phone": "Telefon Raqam",
+        "message": "Xabar",
+        "send": "Yuborish",
+        "community": "Hamjamiyatga Qo'shiling"
+    },
+    "footer": {
+        "desc": "Treyderlarga barqarorlik va moliyaviy erkinlikka erishishda yordam beramiz.",
+        "quick_links": "Tezkor Havolalar",
+        "connect": "Bog'lanish",
+        "rights": "Barcha huquqlar himoyalangan."
+    }
+}

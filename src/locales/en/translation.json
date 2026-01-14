@@ -1,0 +1,45 @@
+{
+    "hero": {
+        "title_start": "Master the Art of",
+        "title_end": "Trading Markets",
+        "subtitle": "Join the elite community of profitable traders. Learn proven strategies, impeccable risk management, and psychology.",
+        "cta_primary": "Join Mentorship",
+        "cta_secondary": "View Results"
+    },
+    "nav": {
+        "home": "Home",
+        "results": "Results",
+        "strategy": "Strategy",
+        "students": "Students",
+        "about": "About",
+        "start": "Start Trading"
+    },
+    "results": {
+        "title": "Proven Results",
+        "month_growth": "Monthly Growth",
+        "win_rate": "Win Rate"
+    },
+    "students": {
+        "title": "Student Success"
+    },
+    "strategy": {
+        "title": "Our Strategies"
+    },
+    "about": {
+        "title": "About the Trader"
+    },
+    "contact": {
+        "title": "Get in Touch",
+        "name": "Your Name",
+        "phone": "Phone Number",
+        "message": "Message",
+        "send": "Send Message",
+        "community": "Join Our Community"
+    },
+    "footer": {
+        "desc": "Helping traders achieve consistency and financial freedom through proven strategies and mentorship.",
+        "quick_links": "Quick Links",
+        "connect": "Connect",
+        "rights": "All rights reserved."
+    }
+}
